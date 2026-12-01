@@ -1,0 +1,91 @@
+/* Mobile First View */
+header{
+  background-color: rgb(22, 88, 88);
+  overflow: hidden;
+}
+
+h1{
+  color: aquamarine;
+  float: left;
+  padding: 0 20px;
+  text-align: center;
+  width: 100%;
+}
+
+
+#hamburger_checkbox{
+  display:none;
+
+}
+
+#hamburger_image{
+  background-color: aquamarine;
+  display:block;
+  margin-bottom: 40px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 2px;
+  width: 10%;
+
+}
+/* Show or hide the menu */
+#hamburger_checkbox:not(:checked) + nav {
+  display: none;
+}
+
+nav a{          
+  color: rgb(255, 255, 255);
+  float: left;
+  font-size: 15px;
+  padding: 20px 20px;
+  text-align: left;
+  text-decoration: none;
+  width: 100%;
+  border: 10px;
+  border-color: black;
+
+}
+/* Invert colours on mouse hover */
+nav a:hover{
+  background-color: aquamarine;
+  color: rgb(20, 88, 88);
+
+}
+/* Invert colours on tab key focus*/
+nav a:focus{
+  background-color: rgb(20, 88, 88);
+  color: rgb(255, 255, 255);
+    
+}
+/* Highlight the current link  */
+.active_nav{
+  background-color: rgb(10, 44, 44);
+  color: white;
+  outline:10px;
+  outline-color: black;
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+
+  /* Hide hamburger menu */
+  #hamburger_menu{
+    display: none;
+
+  }
+  /* show nav links */
+  #hamburger_checkbox:not(:checked) +nav {
+    display: block;
+  }
+  
+  h1{
+    text-align: center;
+    width: 100%;
+  }
+  nav{
+    float: left;
+  }
+  nav a {
+    width: auto;
+  }
+}

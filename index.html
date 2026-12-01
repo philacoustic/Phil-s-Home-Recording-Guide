@@ -1,0 +1,88 @@
+<!-- HTML5 page. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Support letters and symbols. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Home recording guide">
+    <!-- Browser tab title. -->
+    <title>Phil's Home Recording Guide</title>
+    <link rel="icon" type="image/x-icon" href="images/Monitor-inversed.svg">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/footer.css">
+</head>
+<!-- Visible page content. -->
+<body>
+
+<header>
+    <!-- Site title. -->
+    <h1>Phil's Home Recording Guide</h1>
+
+    <label for="hamburger_checkbox">
+        <img src="images/Monitor-inversed.svg" alt="Menu" id="hamburger_image" width="36">
+    </label>
+    <input type="checkbox" id="hamburger_checkbox">
+    <!-- Page navigation. -->
+    <nav>
+        <!-- Highlight the current page. -->
+        <a class="active_nav" href="index.html">Home</a>
+        <a href="photos.html">Photos</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+
+    </nav>
+</header>
+
+<!-- Main content. -->
+<main>
+    <!-- Sidebar with external links. -->
+    <aside>
+        <a href="https://www.soundonsound.com/">soundonsound.com</a>
+        <a href="https://ardour.org/">ardour.org</a>
+        <a href="https://www.ableton.com/en/">ableton.com</a>
+        <a href="https://homerecording.com/">homerecording.com</a>
+        <a href="https://www.apple.com/au/mac/garageband/">garageband</a>
+    </aside>
+
+<!-- Featured image. -->
+<section class="hero">
+
+<h2>Featured Gallery</h2>
+
+<picture>
+<!-- Desktop image. -->
+<source media="(min-width: 1200px)" srcset="images/hero-1920.jpg">
+<!-- Tablet image. -->
+<source media="(min-width: 600px)" srcset="images/hero-960.jpg">
+<!-- Phone and fallback image. -->
+<img src="images/hero-480.jpg" alt="Recording studio equipment">
+</picture>
+
+<!-- Welcome text. -->
+<article>
+    <h2>Home recording article</h2>
+    <p>This website is a basic guide to setting up a home recording studio.The following equipment is required:</p>
+    <ul>
+        <li>Desktop Computer with a Digital Audio Workstation(DAW) installed.</li>
+        <li>Audio Interface</li>
+        <li>Microphone</li>
+        <li>Headphones and Studio Monitors(Speakers)</li>
+        <li>MIDI controller Keyboard</li>
+
+    </ul>
+
+</article>
+
+</section>
+</main>
+
+
+<!-- Page footer. -->
+<footer>
+<p>&copy; 2026 Phil's Home Recording Guide | All rights reserved | Phil Carr</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!-- HTML5 page. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Support letters and symbols. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Home recording guide">
+    <!-- Browser tab title. -->
+    <title>Phil's Home Recording Guide</title>
+
+    <link rel="icon" type="image/x-icon" href="images/Monitor-inversed.svg">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/footer.css">
+</head>
+<!-- Visible page content. -->
+<body>
+
+<header>
+    <!-- Site title. -->
+    <h1>Phil's Home Recording Guide</h1>
+
+    <label for="hamburger_checkbox">
+        <img src="images/Monitor-inversed.svg" alt="Menu" id="hamburger_image" width="100">
+    </label>
+    <input type="checkbox" id="hamburger_checkbox">
+    <!-- Page navigation. -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="photos.html">Photos</a>
+        <a href="about.html">About</a>
+        <!-- Highlight the current page. -->
+        <a class="active_nav" href="contact.html">Contact</a>
+
+    </nav>
+</header>
+<main>
+<!-- Contact form. -->
+<form>
+<!-- Form heading. -->
+<h2>Subscribe to Phil's Home Recording Guide</h2>
+
+<!-- Name field; the label matches the input id. -->
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" placeholder="Your Name"><br>
+
+<!-- Email field checks the email format. -->
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" placeholder="your email address"><br>
+
+<!-- Message box starts five rows tall. -->
+<label for="message">Message:</label>
+<textarea id="message" name="message" rows="5" placeholder="Enter text here"></textarea><br>
+
+<!-- Submit button. -->
+<button type="submit">Submit</button>
+</form>
+</main>
+<!-- Page footer. -->
+<footer>
+<p>&copy; 2026 Phil's Home Recording Guide | All rights reserved | Phil Carr</p>
+</footer>
+</body>
+</html>

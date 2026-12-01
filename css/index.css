@@ -1,0 +1,66 @@
+/* Mobile first view */
+
+h2{
+  display: none;
+
+}
+
+aside{
+  background-color: rgb(10, 44, 44);
+  font-size: 100%;
+  padding: 5px 0;
+  text-align: center;
+  width: 100%;
+  justify-content:center;
+  
+}
+
+aside a{
+  color: aquamarine;
+  display: block;
+  padding: 5px 0;
+  text-decoration: none;
+  width: 100%;
+}
+
+aside a:hover{
+  background-color: aquamarine;
+  color: rgb(20, 88, 88);
+}
+
+aside a:focus{
+  background-color: black;
+  color: white;
+  outline: none;
+}
+
+#main_image{
+  width: 100%;
+}
+
+article{
+  background-color: rgb(20, 88, 88);
+  color: aquamarine;
+  font-size: 100%;
+  padding: 0 10px;
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) {
+  main{
+    display: flex;
+  }
+
+  aside {
+    display: flex;
+    flex-direction: column;
+    float: left;
+    width: 30%;
+  }
+
+  section {
+    display: inline;
+    float: right;
+    width: 70%;
+  }
+}

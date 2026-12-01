@@ -1,0 +1,41 @@
+main > div {
+    background-color: rgb(20, 88, 88);
+    border-radius: 10px;
+    font-size: 30px;
+    padding: 20px;
+    text-align: left;
+}
+
+main > div > h2 {
+    font-size: 24px;
+    color:aquamarine;
+    font-weight: normal;
+    text-align: center;
+}
+
+main > div > p {
+    font-size: 18px;
+    color: aquamarine;
+}
+
+main > div > a {
+    font-size: 15px;
+    color: black;
+}
+
+main {
+    background-color: rgb(10, 44, 44);
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    grid-gap: 20px;
+    padding: 20px;
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) {
+
+    main {
+        grid-template-columns: 1fr 1fr 1fr;
+        
+    }   
+}
